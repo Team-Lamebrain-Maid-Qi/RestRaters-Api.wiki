@@ -19,4 +19,4 @@ A lot of people don't want to download another app. With our service they will b
 ![Schema](https://raw.githubusercontent.com/Team-Lamebrain-Maid-Qi/RestRaters-Api/main/Schema.JPG)
 
 ### Data Flow
-![Data Flow](Midterm-Domain.png)
+![Data Flow](https://raw.githubusercontent.com/Team-Lamebrain-Maid-Qi/RestRaters-Api/main/Midterm-Domain.png)
