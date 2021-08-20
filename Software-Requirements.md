@@ -16,7 +16,7 @@ A lot of people don't want to download another app. With our service they will b
 - our website will not move from sms format to IOS or Android app.
 
 ### UML Model
-![Schema](Schema.JPG)
+![Schema](https://raw.githubusercontent.com/Team-Lamebrain-Maid-Qi/RestRaters-Api/main/Schema.JPG)
 
 ### Data Flow
 ![Data Flow](Midterm-Domain.png)
